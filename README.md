@@ -45,18 +45,6 @@ Methods
 
 Encapsulation
 
-Project Structure
-
-Student-Management-System-Java/
-│
-├── src/
-│   └── Project/
-│       ├── Student.java
-│       ├── StudentManagment.java
-│       └── CursorDemo.java
-│
-└── README.md
-
 How to Run
 
 Clone or download this repository.
@@ -72,3 +60,16 @@ Enter student details and manage records.
 Learning Outcomes
 
 This project helped me understand Java OOP concepts, CRUD operations, ArrayList, and Java collection handling.
+Day-1
+ * Description:
+ * This class is used to store and manage student details.
+ * It contains student ID, name, age, and course.
+ *  * A parameterized constructor initializes student details.
+ * The display() method is used to display student information.
+ Concepts Used:
+   1. Class and Object
+   2. Constructor
+   3. Instance Variables
+   4. Methods
+Author: T.Sheethal
+      
